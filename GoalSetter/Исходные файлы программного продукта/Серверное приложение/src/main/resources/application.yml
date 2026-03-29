@@ -1,0 +1,16 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/telegram_bot_db
+    username: postgres
+    password: password
+  jpa:
+    show-sql: true
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate:
+        format_sql: true
+
+bot:
+  name: g0alsetter_bot
+  token: "8567489084:AAEt4ukSn_ElfyFiDH_Sn-9F6h0lkg59Qs8"
